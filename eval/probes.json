@@ -1,0 +1,14 @@
+[
+  {"query": "safety boots size 9", "why": "only size 7 exists"},
+  {"query": "pvc pipe 50mm", "why": "only 25mm exists"},
+  {"query": "gate valve 25mm", "why": "only 50mm exists"},
+  {"query": "hex bolt m12 x 60mm", "why": "no 60mm"},
+  {"query": "spanner 13mm", "why": "only 12mm"},
+  {"query": "LED panel 24W", "why": "18W and 36W only"},
+  {"query": "armoured cable 10mm", "why": "4mm and 6mm only"},
+  {"query": "cordless drill 12v", "why": "18V only"},
+  {"query": "rccb 63a", "why": "40A only"},
+  {"query": "hex bolt m20", "why": "no M20"},
+  {"query": "cat5 cable", "why": "cat6 only"},
+  {"query": "mcb 63a", "why": "P-0023 and P-0024 look like one product entered twice"}
+]
